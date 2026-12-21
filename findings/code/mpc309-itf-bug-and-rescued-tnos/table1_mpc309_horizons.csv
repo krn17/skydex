@@ -1,0 +1,15 @@
+category,tracklet_id,raw_tile_id,filter,raw_hh,fixed_hh,object_name,a_au,e,n_obs,horizons_residual_or_1d_rms_arcsec
+bright_4filter_calibration,M000332,M000332,u,85,9,(695) Bella,,,1,0.109
+bright_4filter_calibration,M001255,M001255,g,79,12,(1729) Beryl,,,1,0.121
+bright_4filter_calibration,M002613,M002613,g,89,22,(2904) Millman,,,1,0.159
+bright_4filter_calibration,M001003,M001003,r,44,11,(917) Lyka,,,1,0.238
+bright_4filter_calibration,M000823,M000823,i,0,11,(510) Mabella,,,1,0.148
+trapped_known_multiopp_tno,K309_16706,M001929,r,,,(533209) 2014 DR143,39.34,0.293,5,0.040
+trapped_known_multiopp_tno,K309_12634,M001465,r,,,2005 GX186,44.00,0.019,5,0.113
+trapped_known_multiopp_tno,K309_12984,M001503,r,,,(523689) 2014 DL143,46.92,0.218,5,0.041
+trapped_known_multiopp_tno,K309_06822,M000793,r,,,(612026) 1995 DC2,44.16,0.060,4,0.202
+trapped_known_multiopp_tno,K309_08801,M001015,r,,,2017 DY166,61.98,0.424,4,0.047
+trapped_known_multiopp_tno,K309_20894,M002414,r,,,(556130) 2014 KV101,39.16,0.256,4,0.085
+trapped_known_multiopp_tno,K309_19228,M002220,r,,,(652920) 2014 GR53,203.97,0.889,5,0.041
+trapped_known_multiopp_tno,K309_03959,M000462,r,,,(530941) 2011 XJ4,45.69,0.194,4,0.150
+trapped_known_multiopp_tno,K309_19707,M002277,r,,,(652920) 2014 GR53,203.97,0.889,4,0.189

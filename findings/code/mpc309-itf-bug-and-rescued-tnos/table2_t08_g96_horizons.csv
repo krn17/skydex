@@ -1,0 +1,11 @@
+obs_code,bug_class,trkSub,object_name,n_obs,corrected_plus10h_arcsec,raw_control_arcsec,plus7h_control_arcsec,raw_dt_sec,true_dt_sec,cadence_compression_factor
+T08,HST_as_UTC_plus10h_inverted,A10aElV,(1963) Bezovec,4,0.201,348.0,,,,
+T08,HST_as_UTC_plus10h_inverted,A10aElX,(70453) 1999 TS19,4,0.251,483.9,,,,
+T08,HST_as_UTC_plus10h_inverted,A10azqG,(524033) 2000 AN145,4,0.588,184.7,,,,
+T08,HST_as_UTC_plus10h_inverted,A10azqB,(659282) 2018 XT14,5,0.525,433.2,,,,
+T08,HST_as_UTC_plus10h_inverted,A10azqF,(585650) 2018 XY13,4,0.970,155.9,,,,
+T08,HST_as_UTC_plus10h_inverted,A10azqA,(782211) 2014 AE65,4,0.713,305.4,,,,
+G96,compound_minus10h_plus_dt_compression,9U9916A,(93232) 2000 SE147,2,0.472,163.4,51.6,5.18,564.2,108.8
+G96,compound_minus10h_plus_dt_compression,9U9916C,(425295) 2009 WN251,2,0.153,139.8,44.4,5.18,557.9,107.6
+G96,compound_minus10h_plus_dt_compression,9U9921D,(46389) 2001 YJ45,2,0.147,160.7,50.9,5.18,531.0,102.4
+G96,compound_minus10h_plus_dt_compression,9U9943A,(56697) 2000 LO27,2,0.630,129.1,41.9,4.32,577.6,133.7
