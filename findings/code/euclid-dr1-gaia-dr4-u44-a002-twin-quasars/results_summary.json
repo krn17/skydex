@@ -1,0 +1,396 @@
+{
+  "survey": "Euclid DR1-Foundation x Gaia DR4 All-Footprint Quasar Lens and Twin-Quasar Search",
+  "author": "Karan Singh (@krn17, X: @kagniea)",
+  "date": "2026-12-21",
+  "zenodo_doi": "10.5281/zenodo.25486820",
+  "skydex_url": "https://skydex.org/euclid-dr1-gaia-dr4-u44-a002-twin-quasars",
+  "euclid_footprint": {
+    "total_unique_vis_tiles": 10990,
+    "initial_sweep_unique_tiles": 6169,
+    "completion_sweep_unique_tiles": 4821,
+    "initial_sweep_qsos": 59897,
+    "completion_sweep_qsos": 77663,
+    "total_euclid_gaia_qsos": 137560,
+    "cutouts_scored": 527,
+    "defragmented_triples": 1,
+    "clean_high_hesiod_doubles": 236
+  },
+  "hlc2023_01115672_deflector": {
+    "ra_deg": 59.317541,
+    "dec_deg": -56.662484,
+    "sep_arcsec": 2.713,
+    "pa_deg_EofN": 49.2,
+    "d_AG_arcsec": 1.701,
+    "d_BG_arcsec": 1.046,
+    "angle_AGB_deg": 160.8,
+    "wide_41x41_psf": {
+      "netH_signed": 0.0716,
+      "peak_SNR_H": 76.4,
+      "binary_star_null_netH": 0.0019,
+      "radial_G_over_PSF": [
+        {
+          "r_arcsec": [
+            0.0,
+            0.15
+          ],
+          "npix": 9,
+          "mean_G_uJy": 0.09818,
+          "mean_PSF_uJy": 0.09818,
+          "G_over_PSF": 1.0,
+          "excess_sigma": 0.0
+        },
+        {
+          "r_arcsec": [
+            0.15,
+            0.25
+          ],
+          "npix": 12,
+          "mean_G_uJy": 0.07911,
+          "mean_PSF_uJy": 0.06733,
+          "G_over_PSF": 1.17,
+          "excess_sigma": 28.2
+        },
+        {
+          "r_arcsec": [
+            0.25,
+            0.35
+          ],
+          "npix": 16,
+          "mean_G_uJy": 0.05726,
+          "mean_PSF_uJy": 0.04029,
+          "G_over_PSF": 1.42,
+          "excess_sigma": 47.0
+        },
+        {
+          "r_arcsec": [
+            0.35,
+            0.5
+          ],
+          "npix": 32,
+          "mean_G_uJy": 0.03571,
+          "mean_PSF_uJy": 0.02214,
+          "G_over_PSF": 1.61,
+          "excess_sigma": 53.1
+        },
+        {
+          "r_arcsec": [
+            0.5,
+            0.7
+          ],
+          "npix": 70,
+          "mean_G_uJy": 0.01645,
+          "mean_PSF_uJy": 0.00906,
+          "G_over_PSF": 1.82,
+          "excess_sigma": 42.8
+        },
+        {
+          "r_arcsec": [
+            0.7,
+            0.9
+          ],
+          "npix": 87,
+          "mean_G_uJy": 0.00824,
+          "mean_PSF_uJy": 0.00269,
+          "G_over_PSF": 3.06,
+          "excess_sigma": 35.8
+        },
+        {
+          "r_arcsec": [
+            0.9,
+            1.2
+          ],
+          "npix": 159,
+          "mean_G_uJy": 0.00437,
+          "mean_PSF_uJy": 0.00072,
+          "G_over_PSF": 6.08,
+          "excess_sigma": 31.9
+        }
+      ],
+      "local_patch_3psf_chi2": 2658.1,
+      "local_patch_sersic_c0": {
+        "n1": {
+          "re_as": 0.147,
+          "q": 0.71,
+          "flux_G_uJy": 5.5,
+          "m_H": 22.05,
+          "c0_uJy_px": 0.00322,
+          "chi2_patch": 2000.1,
+          "dchi2_vs_3psf": 658.0
+        },
+        "n2": {
+          "re_as": 0.131,
+          "q": 0.67,
+          "flux_G_uJy": 5.7,
+          "m_H": 22.01,
+          "c0_uJy_px": 0.0028,
+          "chi2_patch": 2010.6,
+          "dchi2_vs_3psf": 647.5
+        },
+        "n4": {
+          "re_as": 0.116,
+          "q": 0.64,
+          "flux_G_uJy": 6.12,
+          "m_H": 21.93,
+          "c0_uJy_px": 0.00222,
+          "chi2_patch": 2014.2,
+          "dchi2_vs_3psf": 643.9
+        }
+      },
+      "global_sersic_fits": {
+        "n1": {
+          "re_as": 0.337,
+          "q": 0.68,
+          "m_H_ABG": [
+            19.59,
+            20.32,
+            21.72
+          ],
+          "fG_H": 0.086,
+          "chi2_loc": 20487.1,
+          "dchi2_loc_vs_3psf": 2434.8
+        },
+        "n2": {
+          "re_as": 1.423,
+          "q": 0.41,
+          "m_H_ABG": [
+            19.7,
+            20.53,
+            21.01
+          ],
+          "fG_H": 0.17,
+          "chi2_loc": 16947.2,
+          "dchi2_loc_vs_3psf": 5974.7
+        },
+        "n4": {
+          "re_as": 1.738,
+          "q": 0.44,
+          "m_H_ABG": [
+            19.68,
+            20.48,
+            21.03
+          ],
+          "fG_H": 0.163,
+          "chi2_loc": 15539.8,
+          "dchi2_loc_vs_3psf": 7382.1
+        }
+      }
+    },
+    "des_dr2_ab": {
+      "image_A": {
+        "g": 20.2121,
+        "r": 20.0544,
+        "i": 19.8349,
+        "z": 19.6272,
+        "Y": 19.7579,
+        "S_Gi": 0.985
+      },
+      "image_B": {
+        "g": 20.9787,
+        "r": 20.8987,
+        "i": 20.6954,
+        "z": 20.5012,
+        "Y": 20.7253,
+        "S_Gi": 0.983
+      }
+    },
+    "euclid_4band_ab": {
+      "mag_VIS": [
+        19.97,
+        21.16,
+        23.3
+      ],
+      "mag_Y": [
+        20.03,
+        20.94,
+        22.1
+      ],
+      "mag_J": [
+        19.92,
+        20.72,
+        21.28
+      ],
+      "mag_H": [
+        19.79,
+        20.58,
+        20.75
+      ],
+      "VH_colors": [
+        0.18,
+        0.58,
+        2.55
+      ]
+    },
+    "sie_cosmology_grid": {
+      "fid_zd0p5_flat70": {
+        "sigma_v_kms": 271.9,
+        "log10_Menc_Msun": 11.65,
+        "sis_dt_days": 74.9
+      },
+      "fid_zd0p5_planck18": {
+        "sigma_v_kms": 272.5,
+        "log10_Menc_Msun": 11.666,
+        "sis_dt_days": 77.7
+      },
+      "low_zd0p3": {
+        "sigma_v_kms": 247.1,
+        "log10_Menc_Msun": 11.43,
+        "sis_dt_days": 39.1
+      },
+      "high_zd0p8": {
+        "sigma_v_kms": 319.0,
+        "log10_Menc_Msun": 11.879,
+        "sis_dt_days": 152.1
+      }
+    }
+  },
+  "j032625_381441_twin_quasar": {
+    "ra_deg": 51.605064,
+    "dec_deg": -38.244654,
+    "sep_arcsec": 0.738,
+    "pa_deg_EofN": 8.2,
+    "vis_dchi2_1sersic_to_2psf": 21828,
+    "combined_A_plus_B_mag": 19.9,
+    "excised_scan_angle_blend_epochs_A": [
+      {
+        "t": 1763.36,
+        "G": 20.076
+      },
+      {
+        "t": 1763.53,
+        "G": 20.106
+      },
+      {
+        "t": 2143.66,
+        "G": 21.16
+      },
+      {
+        "t": 3034.7,
+        "G": 19.805
+      },
+      {
+        "t": 3113.32,
+        "G": 19.89
+      },
+      {
+        "t": 3113.4,
+        "G": 19.95
+      }
+    ],
+    "excised_scan_angle_blend_epochs_B": [
+      {
+        "t": 1763.61,
+        "G": 20.095
+      },
+      {
+        "t": 2657.83,
+        "G": 21.967
+      },
+      {
+        "t": 3034.87,
+        "G": 19.896
+      }
+    ],
+    "deblended_gaia_lc_A": {
+      "n": 57,
+      "G_wmean": 20.508,
+      "chi2_r": 9.73,
+      "ptp90": 0.462
+    },
+    "deblended_gaia_lc_B": {
+      "n": 31,
+      "G_wmean": 20.74,
+      "chi2_r": 17.1,
+      "ptp90": 0.397
+    },
+    "deblended_drw_mc_100d": {
+      "max_lag_d": 100,
+      "bw_d": 80.0,
+      "r_raw": 0.675,
+      "lag_raw_d": -80,
+      "p_drw_raw": 0.2019,
+      "r_det": 0.774,
+      "lag_det_d": -60,
+      "p_drw_det": 0.1314
+    },
+    "deblended_drw_mc_360d": {
+      "max_lag_d": 360,
+      "bw_d": 80.0,
+      "r_raw": 0.98,
+      "lag_raw_d": -40,
+      "p_drw_raw": 0.057,
+      "r_det": 0.945,
+      "lag_det_d": -40,
+      "p_drw_det": 0.2594
+    },
+    "companion_masked_41x41_psf_halo": {
+      "VIS": {
+        "flux_AB_core_uJy": [
+          17.24,
+          17.29
+        ],
+        "annulus_0p7_2p0_uJy": 0.83,
+        "annulus_frac_pct": 2.4,
+        "quadrant_fluxes_uJy": [
+          0.24,
+          0.2,
+          0.04,
+          0.36
+        ]
+      },
+      "NIR_Y": {
+        "flux_AB_core_uJy": [
+          18.57,
+          20.05
+        ],
+        "annulus_0p7_2p0_uJy": 3.57,
+        "annulus_frac_pct": 8.5,
+        "quadrant_fluxes_uJy": [
+          1.43,
+          0.43,
+          0.36,
+          1.34
+        ]
+      },
+      "NIR_J": {
+        "flux_AB_core_uJy": [
+          20.88,
+          21.11
+        ],
+        "annulus_0p7_2p0_uJy": 6.16,
+        "annulus_frac_pct": 12.8,
+        "quadrant_fluxes_uJy": [
+          1.75,
+          1.19,
+          1.12,
+          2.1
+        ]
+      },
+      "NIR_H": {
+        "flux_AB_core_uJy": [
+          22.92,
+          28.71
+        ],
+        "annulus_0p7_2p0_uJy": 8.08,
+        "annulus_frac_pct": 13.5,
+        "quadrant_fluxes_uJy": [
+          2.52,
+          1.27,
+          1.46,
+          2.83
+        ]
+      }
+    }
+  },
+  "dr4gaia044652_benchmark": {
+    "arxiv2611_sep_as": 30572.6,
+    "arxiv2612_sep_as": 1.8,
+    "arxiv2612_base_id_matches": [
+      4877987734675447936
+    ],
+    "sie_dt_zd0p8_days": [
+      603.8,
+      618.9
+    ],
+    "esa_arXiv2612_measured_dt_days": "599 +/- 17"
+  }
+}
