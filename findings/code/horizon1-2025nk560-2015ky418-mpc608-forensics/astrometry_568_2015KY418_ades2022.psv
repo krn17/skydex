@@ -1,0 +1,25 @@
+# version=2022
+# observatory
+! mpcCode 568
+! name Maunakea (CFHT 3.6m MegaPrime Public Archive)
+# submitter
+! name K. Singh
+# observers
+! name CADC / CFHT MegaPrime Public Archive (RunID 17AF20)
+# measurers
+! name K. Singh
+# telescope
+! design Reflector
+! aperture 3.6
+! detector CCD
+# comment
+! line Public archival CFHT MegaPrime astrometry (2017-04-27, 3x320s g,
+! line 3x300s r, Gaia DR3 recalibrated, 2007 CFHT ON-vs-OFF verified)
+! line linking 2015 KY418 to rescued MPC 309 K309_19933 (2014-03-26).
+provID|stn|mode|obsTime|ra|dec|rmsRA|rmsDec|astCat|remarks
+2015 KY418|568|CCD|2017-04-27T12:55:32.81Z|226.191587|-2.360004|0.08|0.08|Gaia3|band=Sg;exp=320s;odometer=2100880;runid=17AF20;snr3x3=18.3;off_snr=-1.29
+2015 KY418|568|CCD|2017-04-27T13:01:37.75Z|226.191489|-2.359986|0.08|0.08|Gaia3|band=Sg;exp=320s;odometer=2100881;runid=17AF20;snr3x3=18.8;off_snr=-0.51
+2015 KY418|568|CCD|2017-04-27T13:07:42.90Z|226.191411|-2.359941|0.08|0.08|Gaia3|band=Sg;exp=320s;odometer=2100882;runid=17AF20;snr3x3=16.9;off_snr=+1.42
+2015 KY418|568|CCD|2017-04-27T13:15:00.58Z|226.191282|-2.359895|0.08|0.08|Gaia3|band=Sr;exp=300s;odometer=2100883;runid=17AF20;snr3x3=23.3;off_snr=-1.17
+2015 KY418|568|CCD|2017-04-27T13:20:45.99Z|226.191194|-2.359857|0.08|0.08|Gaia3|band=Sr;exp=300s;odometer=2100884;runid=17AF20;snr3x3=22.1;off_snr=-1.14
+2015 KY418|568|CCD|2017-04-27T13:26:31.57Z|226.191107|-2.359825|0.08|0.08|Gaia3|band=Sr;exp=300s;odometer=2100885;runid=17AF20;snr3x3=22.6;off_snr=+0.21

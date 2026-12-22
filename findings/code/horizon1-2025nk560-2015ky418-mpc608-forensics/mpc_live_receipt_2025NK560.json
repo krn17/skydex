@@ -1,0 +1,16 @@
+{
+  "ack": "H1_W84_2025NK560_v2",
+  "obscode": "W84",
+  "object": "2025 NK560",
+  "n_obs": 3,
+  "submission_id": "2026-12-21T20:42:43.063_0000CRPd",
+  "replaces_rejected": "2026-12-21T20:34:00.695_0000CRPb",
+  "raw_response": "[H1_W84_2025NK560_v2].  Submission ID is 2026-12-21T20:42:43.063_0000CRPd",
+  "utc": "2026-12-21T20:42:44Z",
+  "vmsops_status": "ACCEPTED",
+  "assigned_obsids": [
+    "LxpJOd110000CRPd010000001",
+    "LxpJOd110000CRPd010000002",
+    "LxpJOd110000CRPd010000003"
+  ]
+}

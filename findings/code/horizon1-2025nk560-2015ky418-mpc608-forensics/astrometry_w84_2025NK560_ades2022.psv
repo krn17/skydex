@@ -1,0 +1,22 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name CTIO-DECam (Public Archive)
+# submitter
+! name K. Singh
+# observers
+! name NOIRLab Astro Data Archive / DECam Community Science (2016B-0288)
+# measurers
+! name K. Singh
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# comment
+! line Public archival DECam InstCal astrometry (2016 VR, ON-vs-OFF verified)
+! line linking 2025 NK560 to rescued MPC 309 K309_21577 (M002501, 2014-07-20).
+! line Frames 1-2 use 2016-09-07 CP v1 WCS; frame 3 uses 2023-09-08 CP vx WCS.
+provID|stn|mode|obsTime|ra|dec|rmsRA|rmsDec|astCat|remarks
+2025 NK560|W84|CCD|2016-09-01T02:26:31.39Z|331.553846|-29.485557|0.15|0.15|UNK|band=VR;ccd=N23;exp=400s;expnum=569822;prop=2016B-0288;snr3x3=22.4;off_snr=-0.27
+2025 NK560|W84|CCD|2016-09-04T01:21:49.71Z|331.476041|-29.496415|0.15|0.15|UNK|band=VR;ccd=N23;exp=700s;expnum=570693;prop=2016B-0288;snr3x3=11.9;off_snr=-0.97
+2025 NK560|W84|CCD|2016-09-05T01:30:05.28Z|331.449803|-29.499816|0.15|0.15|UNK|band=VR;ccd=N22;exp=500s;expnum=571013;prop=2016B-0288;snr3x3=14.6;off_snr=-0.07
