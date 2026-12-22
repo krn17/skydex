@@ -1,0 +1,8 @@
+{
+  "timestamp_utc": "2026-12-22T15:23:29Z",
+  "endpoint": "https://minorplanetcenter.net/submit_psv",
+  "ack": "H5_W84_2026DT64_v2",
+  "psv_file": "mpc_submit_W84_2026DT64_v2_gaia3_ades2022.psv",
+  "n_obs": 3,
+  "raw_response": "[H5_W84_2026DT64_v2].  Submission ID is 2026-12-22T15:23:28.639_0000CRXa\n\nHTTP_CODE=200"
+}

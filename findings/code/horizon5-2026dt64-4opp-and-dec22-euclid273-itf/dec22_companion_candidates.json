@@ -1,0 +1,176 @@
+{
+  "tier": "candidate_2opp_requires_3rd_opp_pixels",
+  "note": "Zero overlap with Cerati 526 (arXiv:2611.38833), GCT main+PR2944, or Skydex llms.txt; all archival tracklets WAMO status I at 2026-12-22.",
+  "candidates": [
+    {
+      "label": "MPC309_2026ED131_13p2yr",
+      "des": "K26ED1D",
+      "code": "309",
+      "tid": "K309_03975",
+      "n_mpc": 36,
+      "n_fresh": 4,
+      "arc_yr": 13.226,
+      "rms_1d_as": 0.0785,
+      "trk_rms_as": 0.0326,
+      "blind_looo_miss_as": 47.53,
+      "kfc_2as_rms": 0.079,
+      "kfc_60_m60_180_rms": [
+        0.096,
+        0.088,
+        0.169
+      ],
+      "a_AU": 39.3344,
+      "e": 0.05327,
+      "q_AU": 37.2389,
+      "inc_deg": 7.637,
+      "mag_mpc_med": 23.88,
+      "mag_trk_med": 24.6,
+      "opp_years": [
+        2013,
+        2026
+      ]
+    },
+    {
+      "label": "T09_2026EC9N_9p2yr",
+      "des": "K26EC9N",
+      "code": "T09",
+      "tid": "H298067",
+      "n_mpc": 58,
+      "n_fresh": 3,
+      "arc_yr": 9.184,
+      "rms_1d_as": 0.0768,
+      "trk_rms_as": 0.0916,
+      "blind_looo_miss_as": 24.23,
+      "kfc_2as_rms": 0.077,
+      "kfc_60_m60_180_rms": [
+        0.086,
+        0.078,
+        0.122
+      ],
+      "a_AU": 41.5192,
+      "e": 0.16013,
+      "q_AU": 34.8708,
+      "inc_deg": 17.837,
+      "mag_mpc_med": 23.56,
+      "mag_trk_med": 24.7,
+      "opp_years": [
+        2017,
+        2026
+      ]
+    },
+    {
+      "label": "T09_2025NS9R_ETNO122AU",
+      "des": "K25Ns9R",
+      "code": "T09",
+      "tid": "t75502b",
+      "n_mpc": 11,
+      "n_fresh": 2,
+      "arc_yr": 2.11,
+      "rms_1d_as": 0.1352,
+      "trk_rms_as": 0.0454,
+      "blind_looo_miss_as": 158.37,
+      "kfc_2as_rms": 0.135,
+      "kfc_60_m60_180_rms": [
+        0.273,
+        0.28,
+        0.781
+      ],
+      "a_AU": 122.5392,
+      "e": 0.70256,
+      "q_AU": 36.4479,
+      "inc_deg": 9.455,
+      "mag_mpc_med": 22.61,
+      "mag_trk_med": 23.2,
+      "opp_years": [
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "label": "T09_2025OY5R_ETNO110AU",
+      "des": "K25OY5R",
+      "code": "T09",
+      "tid": "t913005",
+      "n_mpc": 17,
+      "n_fresh": 2,
+      "arc_yr": 2.042,
+      "rms_1d_as": 0.179,
+      "trk_rms_as": 0.0251,
+      "blind_looo_miss_as": 326.83,
+      "kfc_2as_rms": 0.184,
+      "kfc_60_m60_180_rms": [
+        0.761,
+        0.723,
+        2.111
+      ],
+      "a_AU": 110.3536,
+      "e": 0.69133,
+      "q_AU": 34.0629,
+      "inc_deg": 7.971,
+      "mag_mpc_med": 22.92,
+      "mag_trk_med": 23.15,
+      "opp_years": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "label": "W84_2026ED5R_59AU",
+      "des": "K26ED5R",
+      "code": "W84",
+      "tid": "u303806",
+      "n_mpc": 27,
+      "n_fresh": 2,
+      "arc_yr": 2.157,
+      "rms_1d_as": 0.1091,
+      "trk_rms_as": 0.1988,
+      "blind_looo_miss_as": 139.13,
+      "kfc_2as_rms": 0.109,
+      "kfc_60_m60_180_rms": [
+        0.658,
+        0.707,
+        1.906
+      ],
+      "a_AU": 59.3342,
+      "e": 0.3348,
+      "q_AU": 39.4693,
+      "inc_deg": 8.832,
+      "mag_mpc_med": 23.95,
+      "mag_trk_med": 24.2,
+      "opp_years": [
+        2024,
+        2026
+      ]
+    },
+    {
+      "label": "T09_2025NT1Z_q45AU",
+      "des": "K25Nt1Z",
+      "code": "T09",
+      "tid": "t841810",
+      "n_mpc": 15,
+      "n_fresh": 2,
+      "arc_yr": 1.946,
+      "rms_1d_as": 0.1216,
+      "trk_rms_as": 0.0976,
+      "blind_looo_miss_as": 41.84,
+      "kfc_2as_rms": 0.121,
+      "kfc_60_m60_180_rms": [
+        0.351,
+        0.344,
+        1.122
+      ],
+      "a_AU": 46.8557,
+      "e": 0.03919,
+      "q_AU": 45.0194,
+      "inc_deg": 9.087,
+      "mag_mpc_med": 22.82,
+      "mag_trk_med": 23.05,
+      "opp_years": [
+        2024,
+        2025,
+        2026
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# version=2022
+# observatory
+! mpcCode W84
+! name Cerro Tololo-DECam (NOIRLab Public Archive)
+# submitter
+! name K. Singh
+# observers
+! name NOIRLab DECam Archive (Props 2018A-0393, 2019A-0305)
+# measurers
+! name K. Singh
+# telescope
+! design Reflector
+! aperture 4.0
+! detector CCD
+# software
+! astrometry Full-CCD Gaia DR3 quadratic WCS (PM-propagated)
+! photometry PS1 DR2 CCD zero-point, r=5px aperture
+# comment
+! line Archival DECam precoveries of 2026 DT64 (2018-05-11/12 VR, 2021-03-17 i).
+! line Links Subaru T09 H473696 (2016-06-04, WAMO I) to 2026 X05 (4 opp, 57 obs).
+! line 10-body REBOUND IAS15 RMS=0.0502 arcsec (108-dof 0.0516); DQ 1-6 clean (2018: 7=diff-detect).
+provID|stn|mode|obsTime|ra|dec|rmsRA|rmsDec|astCat|mag|band|logSNR|remarks
+2026 DT64|W84|CCD|2018-05-11T01:09:52.08Z|186.9896852|-3.4938195|0.09|0.09|Gaia3|23.83|VR|0.98|expnum=744781;ccd=N10;prop=2018A-0393
+2026 DT64|W84|CCD|2018-05-12T00:39:03.73Z|186.9765097|-3.4888548|0.08|0.08|Gaia3|23.65|VR|1.17|expnum=745228;ccd=N10;prop=2018A-0393
+2026 DT64|W84|CCD|2021-03-17T05:52:06.53Z|191.7391768|-6.4387703|0.10|0.10|Gaia3|22.94|i|0.86|expnum=974288;ccd=S9;prop=2019A-0305
