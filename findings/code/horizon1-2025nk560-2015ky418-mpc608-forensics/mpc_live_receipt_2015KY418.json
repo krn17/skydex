@@ -1,0 +1,19 @@
+{
+  "ack": "H1_568_2015KY418_v1",
+  "obscode": "568",
+  "object": "2015 KY418",
+  "n_obs": 6,
+  "submission_id": "2026-12-22T04:17:01.220_0000CRT9",
+  "raw_response": "[H1_568_2015KY418_v1].  Submission ID is 2026-12-22T04:17:01.220_0000CRT9",
+  "utc": "2026-12-22T04:17:02Z",
+  "note": "Accepted live by MPC vmsops with 6/6 brand-new unique observation IDs assigned.",
+  "vmsops_status": "ACCEPTED",
+  "assigned_obsids": [
+    "Lxq40j3Y0000CRT9010000001",
+    "Lxq40j3Y0000CRT9010000002",
+    "Lxq40j3Y0000CRT9010000003",
+    "Lxq40j3Y0000CRT9010000004",
+    "Lxq40j3Y0000CRT9010000005",
+    "Lxq40j3Y0000CRT9010000006"
+  ]
+}

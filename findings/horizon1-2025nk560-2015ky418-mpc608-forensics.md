@@ -14,7 +14,7 @@ uat:
 moving: true
 discoverer: "Karan Singh (@krn17)"
 discovered_date: "2026-12-21"
-reported_to: "MPC live archival ADES 2022 submissions: 2025 NK560 (2026-12-21T20:42:43.063_0000CRPd, vmsops accepted, 3/3 obsIDs) and 2015 KY418 (2026-12-22T04:17:01.220_0000CRT9); code at https://github.com/krn17/horizon1-mpc309-tno-goldmine"
+reported_to: "MPC live archival ADES 2022 submissions: 2025 NK560 (2026-12-21T20:42:43.063_0000CRPd, vmsops accepted, 3/3 obsIDs) and 2015 KY418 (2026-12-22T04:17:01.220_0000CRT9, vmsops accepted, 6/6 obsIDs); Zenodo DOI https://doi.org/10.5281/zenodo.25513030; code at https://github.com/krn17/horizon1-mpc309-tno-goldmine"
 viewer: solar-orbit
 images:
   cutouts:
@@ -46,7 +46,7 @@ summary_rows:
     dim: "a=47.204 AU, e=0.283, q=33.84 AU, i=28.67 deg; 3 DECam VR (ON 11.9-22.5 vs OFF -0.97..-0.07); MPC vmsops ACCEPTED 0000CRPd"
   - label: "2015 KY418 (K15Kf8Y)"
     value: "3 opp, 3.09 yr, 0.0901 arcsec RMS"
-    dim: "a=55.3085 AU (cand. 5:2 SDO), e=0.4408, q=30.93 AU, i=14.92 deg; 6 Gaia3 CFHT g/r (ON 16.9-23.3 vs 2007 OFF; 568 RMS 0.0262 arcsec; blind LOO 2014 309 = 0.372 arcsec; MPC submitted 0000CRT9)"
+    dim: "a=55.3085 AU (cand. 5:2 SDO), e=0.4408, q=30.93 AU, i=14.92 deg; 6 Gaia3 CFHT g/r (ON 16.9-23.3 vs 2007 OFF; 568 RMS 0.0262 arcsec; blind LOO 2014 309 = 0.372 arcsec; MPC vmsops ACCEPTED 0000CRT9, 6/6 obsIDs)"
   - label: "MPC 608 (2004-04-21)"
     value: "153 obs (+3.000 hr PDT/HST bug)"
     dim: "140/140 daytime SunAlt>0 -> 153/153 night; 49/51 (96.1%) JPL Horizons 608@399: 0.597 vs 72.82 arcsec raw (122x); parallax 0.561 vs 1.94-2.76 arcsec"
