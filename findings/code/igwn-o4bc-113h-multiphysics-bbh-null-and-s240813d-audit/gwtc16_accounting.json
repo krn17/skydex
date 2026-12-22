@@ -1,0 +1,1439 @@
+{
+  "n_gwtc_total_in_100_pairs": 16,
+  "n_recovered": 8,
+  "n_missed": 8,
+  "n_pe_published_events": 11,
+  "n_pe_published_recovered": 7,
+  "n_marginal_no_pe_events": 5,
+  "n_marginal_no_pe_recovered": 1,
+  "events": [
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240907_092521",
+      "grace_id": "S240907ah",
+      "gps": 1409736339.4,
+      "frame_start": 1409732608,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": false,
+      "m1_src": null,
+      "m2_src": null,
+      "Mtot_src": null,
+      "z": null,
+      "Mtot_det": null,
+      "D_L_Mpc": null,
+      "chi_eff": null,
+      "published_network_snr": 8.3,
+      "min_pipeline_far_yr": 4.0,
+      "max_pipeline_p_astro": 0.72,
+      "search_pipelines": [
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 8.3,
+          "far_yr": 4.0,
+          "p_astro": 0.72,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 7.9,
+          "far_yr": 120.0,
+          "p_astro": 0.05,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 7.6,
+          "far_yr": 15.0,
+          "p_astro": 0.55,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": false,
+      "job3_rho_coh_rw": null,
+      "job3_rho_H1_rw": null,
+      "job3_rho_L1_rw": null,
+      "job3_template": null,
+      "job3_dBIC_vs_glitch": null,
+      "accounting_category": "MISSED_LOW_SNR_MARGINAL",
+      "explanation": "Marginal GWTC candidate (min FAR=4/yr >= 1/yr; no LVK PE published); low LVK network SNR=8.30 (expected 2-IFO coherent SNR ~5.9 near/below our 7.2/8.0 threshold); 3-detector H1+L1+V1 LVK SNR includes V1 contribution; our blind scan is H1+L1 only",
+      "paper_mentions_count": 1
+    },
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240907_121650",
+      "grace_id": "S240907ej",
+      "gps": 1409746628.3,
+      "frame_start": 1409744896,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": false,
+      "m1_src": null,
+      "m2_src": null,
+      "Mtot_src": null,
+      "z": null,
+      "Mtot_det": null,
+      "D_L_Mpc": null,
+      "chi_eff": null,
+      "published_network_snr": 9.8,
+      "min_pipeline_far_yr": 6.0,
+      "max_pipeline_p_astro": 0.52,
+      "search_pipelines": [
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 9.8,
+          "far_yr": 6.0,
+          "p_astro": 0.52,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": false,
+      "job3_rho_coh_rw": null,
+      "job3_rho_H1_rw": null,
+      "job3_rho_L1_rw": null,
+      "job3_template": null,
+      "job3_dBIC_vs_glitch": null,
+      "accounting_category": "MISSED_LOW_SNR_MARGINAL",
+      "explanation": "Marginal GWTC candidate (min FAR=6/yr >= 1/yr; no LVK PE published); low LVK network SNR=9.80 (expected 2-IFO coherent SNR ~6.9 near/below our 7.2/8.0 threshold); 3-detector H1+L1+V1 LVK SNR includes V1 contribution; our blind scan is H1+L1 only",
+      "paper_mentions_count": 2
+    },
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240907_153833",
+      "grace_id": "S240907cg",
+      "gps": 1409758731.8,
+      "frame_start": 1409757184,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 38.0,
+      "m2_src": 28.3,
+      "Mtot_src": 67.0,
+      "z": 0.71,
+      "Mtot_det": 114.57,
+      "D_L_Mpc": 4500.0,
+      "chi_eff": 0.04,
+      "published_network_snr": 10.5,
+      "min_pipeline_far_yr": 8e-05,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 10.5,
+          "far_yr": 0.0023,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 9.4,
+          "far_yr": 0.0082,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 10.0,
+          "far_yr": 0.0026,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 9.7,
+          "far_yr": 8e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": true,
+      "job3_rho_coh_rw": 8.179,
+      "job3_rho_H1_rw": 4.131,
+      "job3_rho_L1_rw": 7.423,
+      "job3_template": "XAS_55_42_c-0.4",
+      "job3_dBIC_vs_glitch": 34.13,
+      "accounting_category": "RECOVERED_CONTROL",
+      "explanation": "Blindly recovered at rho_coh_rw=8.179 (H1=4.131, L1=7.423, tmpl=XAS_55_42_c-0.4, dBIC_vs_glitch=34.13).",
+      "paper_mentions_count": 3
+    },
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240908_082628",
+      "grace_id": "S240908bs",
+      "gps": 1409819206.4,
+      "frame_start": 1409818624,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 39.8,
+      "m2_src": 27.7,
+      "Mtot_src": 68.0,
+      "z": 0.53,
+      "Mtot_det": 104.04,
+      "D_L_Mpc": 3100.0,
+      "chi_eff": 0.14,
+      "published_network_snr": 11.1,
+      "min_pipeline_far_yr": 1.2e-05,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 9.8,
+          "far_yr": 0.0069,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 11.1,
+          "far_yr": 1.2e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 10.9,
+          "far_yr": 0.00082,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 9.6,
+          "far_yr": 4.4e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": true,
+      "job3_rho_coh_rw": 9.955,
+      "job3_rho_H1_rw": 7.393,
+      "job3_rho_L1_rw": 6.797,
+      "job3_template": "XAS_58_44_c+0.0",
+      "job3_dBIC_vs_glitch": 59.45,
+      "accounting_category": "RECOVERED_CONTROL",
+      "explanation": "Blindly recovered at rho_coh_rw=9.955 (H1=7.393, L1=6.797, tmpl=XAS_58_44_c+0.0, dBIC_vs_glitch=59.45).",
+      "paper_mentions_count": 6
+    },
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240908_125134",
+      "grace_id": "S240908dg",
+      "gps": 1409835112.3,
+      "frame_start": 1409835008,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 45.0,
+      "m2_src": 32.0,
+      "Mtot_src": 77.0,
+      "z": 0.74,
+      "Mtot_det": 133.98,
+      "D_L_Mpc": 4700.0,
+      "chi_eff": -0.09,
+      "published_network_snr": 8.6,
+      "min_pipeline_far_yr": 0.29,
+      "max_pipeline_p_astro": 0.97,
+      "search_pipelines": [
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 8.4,
+          "far_yr": 0.29,
+          "p_astro": 0.97,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 8.6,
+          "far_yr": 1.0,
+          "p_astro": 0.85,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 7.8,
+          "far_yr": 1.9000000000000001,
+          "p_astro": 0.88,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": true,
+      "job3_rho_coh_rw": 7.958,
+      "job3_rho_H1_rw": 4.645,
+      "job3_rho_L1_rw": 6.674,
+      "job3_template": "XAS_75_55_c+0.0",
+      "job3_dBIC_vs_glitch": 14.13,
+      "accounting_category": "RECOVERED_CONTROL",
+      "explanation": "Blindly recovered at rho_coh_rw=7.958 (H1=4.645, L1=6.674, tmpl=XAS_75_55_c+0.0, dBIC_vs_glitch=14.13).",
+      "paper_mentions_count": 4
+    },
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240526_093944",
+      "grace_id": "S240526ak",
+      "gps": 1400751602.7,
+      "frame_start": 1400750080,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 14.5,
+      "m2_src": 8.4,
+      "Mtot_src": 23.2,
+      "z": 0.35,
+      "Mtot_det": 31.32,
+      "D_L_Mpc": 1940.0,
+      "chi_eff": 0.22,
+      "published_network_snr": 9.7,
+      "min_pipeline_far_yr": 0.14,
+      "max_pipeline_p_astro": 0.97,
+      "search_pipelines": [
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 9.7,
+          "far_yr": 0.14,
+          "p_astro": 0.97,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": false,
+      "job3_rho_coh_rw": null,
+      "job3_rho_H1_rw": null,
+      "job3_rho_L1_rw": null,
+      "job3_template": null,
+      "job3_dBIC_vs_glitch": null,
+      "accounting_category": "MISSED_COARSE_BANK_OR_THRESHOLD",
+      "explanation": "low LVK network SNR=9.70 (expected 2-IFO coherent SNR ~6.9 near/below our 7.2/8.0 threshold); moderate M_tot_det=31.3 M_sun with sparse 64-template grid spacing (bank optimized for M_tot>=40 M_sun eccentric/IMBH); 3-detector H1+L1+V1 LVK SNR includes V1 contribution; our blind scan is H1+L1 only",
+      "paper_mentions_count": 4
+    },
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240527_150907",
+      "grace_id": "S240527dh",
+      "gps": 1400857765.4,
+      "frame_start": 1400856576,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": false,
+      "m1_src": null,
+      "m2_src": null,
+      "Mtot_src": null,
+      "z": null,
+      "Mtot_det": null,
+      "D_L_Mpc": null,
+      "chi_eff": null,
+      "published_network_snr": 9.2,
+      "min_pipeline_far_yr": 2.2,
+      "max_pipeline_p_astro": 0.81,
+      "search_pipelines": [
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 9.2,
+          "far_yr": 2.2,
+          "p_astro": 0.81,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": false,
+      "job3_rho_coh_rw": null,
+      "job3_rho_H1_rw": null,
+      "job3_rho_L1_rw": null,
+      "job3_template": null,
+      "job3_dBIC_vs_glitch": null,
+      "accounting_category": "MISSED_LOW_SNR_MARGINAL",
+      "explanation": "Marginal GWTC candidate (min FAR=2.2/yr >= 1/yr; no LVK PE published); low LVK network SNR=9.20 (expected 2-IFO coherent SNR ~6.5 near/below our 7.2/8.0 threshold); 3-detector H1+L1+V1 LVK SNR includes V1 contribution; our blind scan is H1+L1 only",
+      "paper_mentions_count": 1
+    },
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240527_183429",
+      "grace_id": "S240527en",
+      "gps": 1400870087.1,
+      "frame_start": 1400868864,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 52.0,
+      "m2_src": 33.0,
+      "Mtot_src": 84.0,
+      "z": 0.96,
+      "Mtot_det": 164.64,
+      "D_L_Mpc": 6400.0,
+      "chi_eff": 0.31,
+      "published_network_snr": 10.4,
+      "min_pipeline_far_yr": 0.00017,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 10.4,
+          "far_yr": 0.0013,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 9.4,
+          "far_yr": 0.0012,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 9.7,
+          "far_yr": 0.18,
+          "p_astro": 0.97,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 9.9,
+          "far_yr": 0.00017,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": true,
+      "job3_rho_coh_rw": 9.37,
+      "job3_rho_H1_rw": 7.478,
+      "job3_rho_L1_rw": 5.819,
+      "job3_template": "XAS_110_75_c+0.4",
+      "job3_dBIC_vs_glitch": 48.1,
+      "accounting_category": "RECOVERED_CONTROL",
+      "explanation": "Blindly recovered at rho_coh_rw=9.37 (H1=7.478, L1=5.819, tmpl=XAS_110_75_c+0.4, dBIC_vs_glitch=48.1).",
+      "paper_mentions_count": 5
+    },
+    {
+      "run": "O4b",
+      "catalog": "GWTC-5.0",
+      "name": "GW240527_230910",
+      "grace_id": "S240527fv",
+      "gps": 1400886568.4,
+      "frame_start": 1400885248,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 27.6,
+      "m2_src": 10.0,
+      "Mtot_src": 37.5,
+      "z": 0.23,
+      "Mtot_det": 46.12,
+      "D_L_Mpc": 1190.0,
+      "chi_eff": -0.03,
+      "published_network_snr": 11.0,
+      "min_pipeline_far_yr": 1.3999999999999998e-05,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 9.3,
+          "far_yr": 1.1,
+          "p_astro": 0.89,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 10.6,
+          "far_yr": 0.053,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 11.0,
+          "far_yr": 1.3999999999999998e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 9.7,
+          "far_yr": 0.0071,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": false,
+      "job3_rho_coh_rw": null,
+      "job3_rho_H1_rw": null,
+      "job3_rho_L1_rw": null,
+      "job3_template": null,
+      "job3_dBIC_vs_glitch": null,
+      "accounting_category": "MISSED_COARSE_BANK_OR_THRESHOLD",
+      "explanation": "LVK network SNR=11.00",
+      "paper_mentions_count": 3
+    },
+    {
+      "run": "O4c",
+      "catalog": "GWTC-6.0",
+      "name": "GW251108_103243",
+      "grace_id": "S251108dn",
+      "gps": 1446633181.6,
+      "frame_start": 1446629376,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 13.6,
+      "m2_src": 7.2,
+      "Mtot_src": 20.8,
+      "z": 0.22,
+      "Mtot_det": 25.38,
+      "D_L_Mpc": 1120.0,
+      "chi_eff": 0.06,
+      "published_network_snr": 12.3,
+      "min_pipeline_far_yr": 1e-05,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 12.0,
+          "far_yr": 1e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 12.3,
+          "far_yr": 0.0025,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 11.4,
+          "far_yr": 3.9e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": true,
+      "job3_rho_coh_rw": 11.163,
+      "job3_rho_H1_rw": 7.191,
+      "job3_rho_L1_rw": 8.838,
+      "job3_template": "XAS_14_10_c+0.0",
+      "job3_dBIC_vs_glitch": 109.78,
+      "accounting_category": "RECOVERED_CONTROL",
+      "explanation": "Blindly recovered at rho_coh_rw=11.163 (H1=7.191, L1=8.838, tmpl=XAS_14_10_c+0.0, dBIC_vs_glitch=109.78).",
+      "paper_mentions_count": 4
+    },
+    {
+      "run": "O4c",
+      "catalog": "GWTC-6.0",
+      "name": "GW251108_173726",
+      "grace_id": "S251108er",
+      "gps": 1446658664.1,
+      "frame_start": 1446658048,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": false,
+      "m1_src": null,
+      "m2_src": null,
+      "Mtot_src": null,
+      "z": null,
+      "Mtot_det": null,
+      "D_L_Mpc": null,
+      "chi_eff": null,
+      "published_network_snr": 10.1,
+      "min_pipeline_far_yr": 5.4,
+      "max_pipeline_p_astro": 0.6,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 10.1,
+          "far_yr": 5.4,
+          "p_astro": 0.6,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 8.1,
+          "far_yr": 130.0,
+          "p_astro": 0.09,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": false,
+      "job3_rho_coh_rw": null,
+      "job3_rho_H1_rw": null,
+      "job3_rho_L1_rw": null,
+      "job3_template": null,
+      "job3_dBIC_vs_glitch": null,
+      "accounting_category": "MISSED_LOW_SNR_MARGINAL",
+      "explanation": "Marginal GWTC candidate (min FAR=5.4/yr >= 1/yr; no LVK PE published); low LVK network SNR=10.10 (expected 2-IFO coherent SNR ~7.1 near/below our 7.2/8.0 threshold); 3-detector H1+L1+V1 LVK SNR includes V1 contribution; our blind scan is H1+L1 only",
+      "paper_mentions_count": 1
+    },
+    {
+      "run": "O4c",
+      "catalog": "GWTC-6.0",
+      "name": "GW251108_191328",
+      "grace_id": "S251108fi",
+      "gps": 1446664426.5,
+      "frame_start": 1446662144,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 34.0,
+      "m2_src": 23.2,
+      "Mtot_src": 57.6,
+      "z": 0.56,
+      "Mtot_det": 89.86,
+      "D_L_Mpc": 3400.0,
+      "chi_eff": 0.08,
+      "published_network_snr": 10.6,
+      "min_pipeline_far_yr": 1.7e-05,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 10.6,
+          "far_yr": 0.0012,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 10.5,
+          "far_yr": 1.7e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 10.0,
+          "far_yr": 0.012,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 9.5,
+          "far_yr": 0.002,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": true,
+      "job3_rho_coh_rw": 9.37,
+      "job3_rho_H1_rw": 7.268,
+      "job3_rho_L1_rw": 5.953,
+      "job3_template": "XPHM_65_45_cz+0.4_cp0.6",
+      "job3_dBIC_vs_glitch": 55.67,
+      "accounting_category": "RECOVERED_CONTROL",
+      "explanation": "Blindly recovered at rho_coh_rw=9.37 (H1=7.268, L1=5.953, tmpl=XPHM_65_45_cz+0.4_cp0.6, dBIC_vs_glitch=55.67).",
+      "paper_mentions_count": 3
+    },
+    {
+      "run": "O4c",
+      "catalog": "GWTC-6.0",
+      "name": "GW251110_054357",
+      "grace_id": "S251110au",
+      "gps": 1446788655.8,
+      "frame_start": 1446785024,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": false,
+      "m1_src": null,
+      "m2_src": null,
+      "Mtot_src": null,
+      "z": null,
+      "Mtot_det": null,
+      "D_L_Mpc": null,
+      "chi_eff": null,
+      "published_network_snr": 9.6,
+      "min_pipeline_far_yr": 2.0,
+      "max_pipeline_p_astro": 0.83,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 9.6,
+          "far_yr": 5.3,
+          "p_astro": 0.61,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 8.6,
+          "far_yr": 2.0,
+          "p_astro": 0.83,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 8.9,
+          "far_yr": 46.0,
+          "p_astro": 0.15,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 8.3,
+          "far_yr": 3.5,
+          "p_astro": 0.79,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": true,
+      "job3_rho_coh_rw": 8.578,
+      "job3_rho_H1_rw": 5.982,
+      "job3_rho_L1_rw": 6.17,
+      "job3_template": "XAS_38_30_c+0.0",
+      "job3_dBIC_vs_glitch": 46.02,
+      "accounting_category": "RECOVERED_CONTROL",
+      "explanation": "Blindly recovered at rho_coh_rw=8.578 (H1=5.982, L1=6.17, tmpl=XAS_38_30_c+0.0, dBIC_vs_glitch=46.02).",
+      "paper_mentions_count": 1
+    },
+    {
+      "run": "O4c",
+      "catalog": "GWTC-6.0",
+      "name": "GW250725_040944",
+      "grace_id": "S250725j",
+      "gps": 1437451802.2,
+      "frame_start": 1437450240,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 28.7,
+      "m2_src": 9.0,
+      "Mtot_src": 37.7,
+      "z": 0.09,
+      "Mtot_det": 41.09,
+      "D_L_Mpc": 410.0,
+      "chi_eff": -0.07,
+      "published_network_snr": 11.6,
+      "min_pipeline_far_yr": 1e-05,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 11.4,
+          "far_yr": 0.00069,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 11.6,
+          "far_yr": 1e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 11.6,
+          "far_yr": 0.17,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": false,
+      "job3_rho_coh_rw": null,
+      "job3_rho_H1_rw": null,
+      "job3_rho_L1_rw": null,
+      "job3_template": null,
+      "job3_dBIC_vs_glitch": null,
+      "accounting_category": "MISSED_COARSE_BANK_OR_THRESHOLD",
+      "explanation": "LVK network SNR=11.60; moderate M_tot_det=41.1 M_sun with sparse 64-template grid spacing (bank optimized for M_tot>=40 M_sun eccentric/IMBH)",
+      "paper_mentions_count": 6
+    },
+    {
+      "run": "O4c",
+      "catalog": "GWTC-6.0",
+      "name": "GW250725_042050",
+      "grace_id": "S250725l",
+      "gps": 1437452468.9,
+      "frame_start": 1437450240,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 42.0,
+      "m2_src": 10.9,
+      "Mtot_src": 53.0,
+      "z": 0.47,
+      "Mtot_det": 77.91,
+      "D_L_Mpc": 2700.0,
+      "chi_eff": 0.23,
+      "published_network_snr": 9.7,
+      "min_pipeline_far_yr": 0.0008,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 9.1,
+          "far_yr": 0.92,
+          "p_astro": 0.87,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 9.7,
+          "far_yr": 0.0008,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 9.4,
+          "far_yr": 0.24,
+          "p_astro": 0.96,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 9.1,
+          "far_yr": 0.0063,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": false,
+      "job3_rho_coh_rw": null,
+      "job3_rho_H1_rw": null,
+      "job3_rho_L1_rw": null,
+      "job3_template": null,
+      "job3_dBIC_vs_glitch": null,
+      "accounting_category": "MISSED_COARSE_BANK_OR_THRESHOLD",
+      "explanation": "low LVK network SNR=9.70 (expected 2-IFO coherent SNR ~6.9 near/below our 7.2/8.0 threshold); 3-detector H1+L1+V1 LVK SNR includes V1 contribution; our blind scan is H1+L1 only",
+      "paper_mentions_count": 4
+    },
+    {
+      "run": "O4c",
+      "catalog": "GWTC-6.0",
+      "name": "GW250726_082815",
+      "grace_id": "S250726ak",
+      "gps": 1437553713.4,
+      "frame_start": 1437552640,
+      "detectors": [
+        "H1",
+        "L1",
+        "V1"
+      ],
+      "clean_64s_H1_L1_cat2": [
+        true,
+        true
+      ],
+      "pe_published_in_gwtc": true,
+      "m1_src": 54.0,
+      "m2_src": 39.0,
+      "Mtot_src": 94.0,
+      "z": 0.53,
+      "Mtot_det": 143.82,
+      "D_L_Mpc": 3100.0,
+      "chi_eff": 0.04,
+      "published_network_snr": 12.2,
+      "min_pipeline_far_yr": 1e-05,
+      "max_pipeline_p_astro": 0.99,
+      "search_pipelines": [
+        {
+          "pipeline": "CWB",
+          "is_preferred": false,
+          "snr": 11.5,
+          "far_yr": 0.0012,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "gstlal",
+          "is_preferred": false,
+          "snr": 12.1,
+          "far_yr": 1e-05,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "MBTA",
+          "is_preferred": false,
+          "snr": 12.2,
+          "far_yr": 0.0045,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        },
+        {
+          "pipeline": "pycbc",
+          "is_preferred": false,
+          "snr": 11.9,
+          "far_yr": 0.023,
+          "p_astro": 0.99,
+          "m1_src": null,
+          "m2_src": null
+        }
+      ],
+      "recovered_by_job3": true,
+      "job3_rho_coh_rw": 11.493,
+      "job3_rho_H1_rw": 8.099,
+      "job3_rho_L1_rw": 8.31,
+      "job3_template": "XAS_75_55_c+0.0",
+      "job3_dBIC_vs_glitch": 48.68,
+      "accounting_category": "RECOVERED_CONTROL",
+      "explanation": "Blindly recovered at rho_coh_rw=11.493 (H1=8.099, L1=8.31, tmpl=XAS_75_55_c+0.0, dBIC_vs_glitch=48.68).",
+      "paper_mentions_count": 4
+    }
+  ],
+  "o4c_1446770371_dropout_proof": {
+    "cutout_file": "results/job3_cutouts/O4c_BLIND_1446770371.14.npz",
+    "trigger_gps": 1446770371.14,
+    "frame_start": 1446768640,
+    "trigger_block_gps": [
+      1446770320,
+      1446770384
+    ],
+    "trigger_block_central_48s_gps": [
+      1446770328,
+      1446770376
+    ],
+    "o4c_h1_cbc_cat2_near": [
+      [
+        1446751257,
+        1446795808
+      ]
+    ],
+    "o4c_l1_cbc_cat2_near": [
+      [
+        1446763068,
+        1446770388
+      ],
+      [
+        1446770525,
+        1446774018
+      ]
+    ],
+    "o4c_l1_data_near": [
+      [
+        1446763068,
+        1446770388
+      ],
+      [
+        1446770525,
+        1446774018
+      ]
+    ],
+    "l1_lock_loss_gap_gps": [
+      1446770388,
+      1446770525
+    ],
+    "l1_lock_loss_duration_s": 137,
+    "gap_start_minus_trigger_s": 16.86,
+    "gap_start_minus_block_end_s": 4.0,
+    "cutout_window_gps": [
+      1446770243.14,
+      1446770499.14
+    ],
+    "zero_dropout_samples_in_scanned_blocks": true,
+    "explanation": "L1 experienced a real 137-second GWOSC lock-loss gap [1446770388, 1446770525] beginning +16.86 s after t_gps=1446770371.14 (and +4.0 s after the end of scanned 64 s block [1446770320, 1446770384]). Because job3 strictly enforces np.all(cl_hl[sp:sp+64]) on every scanned block, zero lock-loss samples entered the blind scan or time slides; the 43.4% L1 zeros observed in the diagnostic 256 s NPZ cutout [1446770243.14, 1446770499.14] occur exclusively across the post-trigger lock-loss window [1446770388, 1446770499.14] (111.14 s / 256 s = 43.4%)."
+  },
+  "uncat_triggers_ge_7p2_count": 14,
+  "uncat_triggers_ge_7p2": [
+    {
+      "run": "O4c",
+      "frame_start": 1437540352,
+      "t_gps": 1437542711.5449,
+      "template_id": "ECC_80_60_e0.45",
+      "family": "eccentric",
+      "rho_coh_raw": 7.595,
+      "rho_coh_rw": 7.513,
+      "rho_H1": 5.853,
+      "c2_H1": 0.749,
+      "rw_H1": 5.853,
+      "rho_L1": 4.895,
+      "c2_L1": 1.105,
+      "rw_L1": 4.766,
+      "dt_HL_ms": 5.859,
+      "snr_ratio": 0.814,
+      "delta_rw_fwd_minus_rev": 2.121,
+      "dBIC_vs_glitch": 18.8,
+      "dBIC_vs_noise": 7.93,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437540352-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437540352-4096.hdf5"
+    },
+    {
+      "run": "O4c",
+      "frame_start": 1437552640,
+      "t_gps": 1437552658.8037,
+      "template_id": "XAS_14_10_c+0.0",
+      "family": "circular",
+      "rho_coh_raw": 7.556,
+      "rho_coh_rw": 7.415,
+      "rho_H1": 6.181,
+      "c2_H1": 1.114,
+      "rw_H1": 6.003,
+      "rho_L1": 4.505,
+      "c2_L1": 0.882,
+      "rw_L1": 4.505,
+      "dt_HL_ms": 10.742,
+      "snr_ratio": 0.75,
+      "delta_rw_fwd_minus_rev": 6.092,
+      "dBIC_vs_glitch": 45.82,
+      "dBIC_vs_noise": 6.46,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437552640-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437552640-4096.hdf5"
+    },
+    {
+      "run": "O4b",
+      "frame_start": 1400827904,
+      "t_gps": 1400830289.8613,
+      "template_id": "ECC_135_95_e0.45",
+      "family": "eccentric",
+      "rho_coh_raw": 7.961,
+      "rho_coh_rw": 7.368,
+      "rho_H1": 4.674,
+      "c2_H1": 1.283,
+      "rw_H1": 4.341,
+      "rho_L1": 6.789,
+      "c2_L1": 1.304,
+      "rw_L1": 6.273,
+      "dt_HL_ms": 9.766,
+      "snr_ratio": 0.692,
+      "delta_rw_fwd_minus_rev": 4.421,
+      "dBIC_vs_glitch": 14.9,
+      "dBIC_vs_noise": 5.76,
+      "v1_url": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1399848960/V-V1_GWOSC_O4b_4KHZ_R1-1400827904-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4b/O4b_4KHZ_R1/STRAIN_HDF/V1/1399848960/V-V1_GWOSC_O4b_4KHZ_R1-1400827904-4096.hdf5"
+    },
+    {
+      "run": "O4c",
+      "frame_start": 1446596608,
+      "t_gps": 1446598591.0068,
+      "template_id": "XAS_45_18_c+0.3",
+      "family": "circular",
+      "rho_coh_raw": 7.346,
+      "rho_coh_rw": 7.346,
+      "rho_H1": 5.202,
+      "c2_H1": 0.902,
+      "rw_H1": 5.202,
+      "rho_L1": 5.239,
+      "c2_L1": 0.905,
+      "rw_L1": 5.239,
+      "dt_HL_ms": -0.977,
+      "snr_ratio": 0.993,
+      "delta_rw_fwd_minus_rev": 6.354,
+      "dBIC_vs_glitch": 40.07,
+      "dBIC_vs_noise": 5.44,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1445986304/V-V1_GWOSC_O4c_4KHZ_R1-1446596608-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1445986304/V-V1_GWOSC_O4c_4KHZ_R1-1446596608-4096.hdf5"
+    },
+    {
+      "run": "O4c",
+      "frame_start": 1437573120,
+      "t_gps": 1437574571.7871,
+      "template_id": "XAS_55_42_c-0.4",
+      "family": "circular",
+      "rho_coh_raw": 7.307,
+      "rho_coh_rw": 7.307,
+      "rho_H1": 4.878,
+      "c2_H1": 0.909,
+      "rw_H1": 4.878,
+      "rho_L1": 5.99,
+      "c2_L1": 0.818,
+      "rw_L1": 5.99,
+      "dt_HL_ms": 6.836,
+      "snr_ratio": 0.814,
+      "delta_rw_fwd_minus_rev": 5.022,
+      "dBIC_vs_glitch": 31.73,
+      "dBIC_vs_noise": 4.87,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437573120-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437573120-4096.hdf5"
+    },
+    {
+      "run": "O4c",
+      "frame_start": 1437560832,
+      "t_gps": 1437562453.6055,
+      "template_id": "XAS_26_20_c+0.0",
+      "family": "circular",
+      "rho_coh_raw": 7.555,
+      "rho_coh_rw": 7.299,
+      "rho_H1": 6.245,
+      "c2_H1": 0.786,
+      "rw_H1": 6.245,
+      "rho_L1": 4.888,
+      "c2_L1": 1.368,
+      "rw_L1": 4.44,
+      "dt_HL_ms": -7.812,
+      "snr_ratio": 0.711,
+      "delta_rw_fwd_minus_rev": 5.946,
+      "dBIC_vs_glitch": 41.96,
+      "dBIC_vs_noise": 4.76,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437560832-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437560832-4096.hdf5"
+    },
+    {
+      "run": "O4b",
+      "frame_start": 1409761280,
+      "t_gps": 1409764688.1807,
+      "template_id": "XAS_55_42_c+0.4",
+      "family": "circular",
+      "rho_coh_raw": 7.317,
+      "rho_coh_rw": 7.217,
+      "rho_H1": 5.451,
+      "c2_H1": 0.776,
+      "rw_H1": 5.451,
+      "rho_L1": 4.92,
+      "c2_L1": 1.121,
+      "rw_L1": 4.77,
+      "dt_HL_ms": -7.812,
+      "snr_ratio": 0.875,
+      "delta_rw_fwd_minus_rev": 6.142,
+      "dBIC_vs_glitch": 25.42,
+      "dBIC_vs_noise": 3.56,
+      "v1_url": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1409286144/V-V1_GWOSC_O4b_4KHZ_R1-1409761280-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4b/O4b_4KHZ_R1/STRAIN_HDF/V1/1409286144/V-V1_GWOSC_O4b_4KHZ_R1-1409761280-4096.hdf5"
+    },
+    {
+      "run": "O4b",
+      "frame_start": 1400827904,
+      "t_gps": 1400829249.8154,
+      "template_id": "XPHM_210_130_cz+0.0_cp0.5",
+      "family": "hm_imbh",
+      "rho_coh_raw": 7.214,
+      "rho_coh_rw": 7.214,
+      "rho_H1": 5.403,
+      "c2_H1": 0.845,
+      "rw_H1": 5.403,
+      "rho_L1": 4.82,
+      "c2_L1": 0.817,
+      "rw_L1": 4.82,
+      "dt_HL_ms": 10.742,
+      "snr_ratio": 0.892,
+      "delta_rw_fwd_minus_rev": 1.542,
+      "dBIC_vs_glitch": 11.87,
+      "dBIC_vs_noise": 3.52,
+      "v1_url": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1399848960/V-V1_GWOSC_O4b_4KHZ_R1-1400827904-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4b/O4b_4KHZ_R1/STRAIN_HDF/V1/1399848960/V-V1_GWOSC_O4b_4KHZ_R1-1400827904-4096.hdf5"
+    },
+    {
+      "run": "O4b",
+      "frame_start": 1400868864,
+      "t_gps": 1400869014.7227,
+      "template_id": "XPHM_65_45_cz+0.4_cp0.6",
+      "family": "hm_imbh",
+      "rho_coh_raw": 7.202,
+      "rho_coh_rw": 7.202,
+      "rho_H1": 4.53,
+      "c2_H1": 0.947,
+      "rw_H1": 4.53,
+      "rho_L1": 5.668,
+      "c2_L1": 0.942,
+      "rw_L1": 5.668,
+      "dt_HL_ms": 4.883,
+      "snr_ratio": 0.799,
+      "delta_rw_fwd_minus_rev": 3.523,
+      "dBIC_vs_glitch": 23.95,
+      "dBIC_vs_noise": 3.35,
+      "v1_url": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1399848960/V-V1_GWOSC_O4b_4KHZ_R1-1400868864-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4b/O4b_4KHZ_R1/STRAIN_HDF/V1/1399848960/V-V1_GWOSC_O4b_4KHZ_R1-1400868864-4096.hdf5"
+    },
+    {
+      "run": "O4c",
+      "frame_start": 1446768640,
+      "t_gps": 1446770371.1357,
+      "template_id": "ECC_80_60_e0.45",
+      "family": "eccentric",
+      "rho_coh_raw": 70.689,
+      "rho_coh_rw": 17.246,
+      "rho_H1": 97.913,
+      "c2_H1": 21.852,
+      "rw_H1": 23.51,
+      "rho_L1": 4.684,
+      "c2_L1": 1.256,
+      "rw_L1": 4.382,
+      "dt_HL_ms": -2.93,
+      "snr_ratio": 0.186,
+      "delta_rw_fwd_minus_rev": 9.895,
+      "dBIC_vs_glitch": -9546.72,
+      "dBIC_vs_noise": 248.9,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1445986304/V-V1_GWOSC_O4c_4KHZ_R1-1446768640-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1445986304/V-V1_GWOSC_O4c_4KHZ_R1-1446768640-4096.hdf5"
+    },
+    {
+      "run": "O4c",
+      "frame_start": 1437556736,
+      "t_gps": 1437557289.5732,
+      "template_id": "ECC_165_115_e0.15",
+      "family": "eccentric",
+      "rho_coh_raw": 1104.963,
+      "rho_coh_rw": 9.822,
+      "rho_H1": 4.283,
+      "c2_H1": 0.597,
+      "rw_H1": 4.283,
+      "rho_L1": 1564.041,
+      "c2_L1": 17617.359,
+      "rw_L1": 13.227,
+      "dt_HL_ms": -4.883,
+      "snr_ratio": 0.324,
+      "delta_rw_fwd_minus_rev": 12.72,
+      "dBIC_vs_glitch": -627.26,
+      "dBIC_vs_noise": 47.95,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437556736-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1436549120/V-V1_GWOSC_O4c_4KHZ_R1-1437556736-4096.hdf5"
+    },
+    {
+      "run": "O4c",
+      "frame_start": 1446780928,
+      "t_gps": 1446782851.0322,
+      "template_id": "ECC_60_45_e0.45",
+      "family": "eccentric",
+      "rho_coh_raw": 423.048,
+      "rho_coh_rw": 8.085,
+      "rho_H1": 602.511,
+      "c2_H1": 4030.072,
+      "rw_H1": 10.653,
+      "rho_L1": 4.373,
+      "c2_L1": 0.652,
+      "rw_L1": 4.373,
+      "dt_HL_ms": 3.906,
+      "snr_ratio": 0.41,
+      "delta_rw_fwd_minus_rev": 7.565,
+      "dBIC_vs_glitch": -257444.92,
+      "dBIC_vs_noise": 16.85,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1445986304/V-V1_GWOSC_O4c_4KHZ_R1-1446780928-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1445986304/V-V1_GWOSC_O4c_4KHZ_R1-1446780928-4096.hdf5"
+    },
+    {
+      "run": "O4c",
+      "frame_start": 1446662144,
+      "t_gps": 1446662969.4717,
+      "template_id": "ECC_80_60_e0.30",
+      "family": "eccentric",
+      "rho_coh_raw": 8.367,
+      "rho_coh_rw": 7.626,
+      "rho_H1": 8.881,
+      "c2_H1": 1.446,
+      "rw_H1": 7.905,
+      "rho_L1": 4.237,
+      "c2_L1": 0.614,
+      "rw_L1": 4.237,
+      "dt_HL_ms": -9.766,
+      "snr_ratio": 0.536,
+      "delta_rw_fwd_minus_rev": 2.136,
+      "dBIC_vs_glitch": -129.91,
+      "dBIC_vs_noise": 9.63,
+      "v1_url": "https://gwosc.org/archive/data/O4c_4KHZ_R1/1445986304/V-V1_GWOSC_O4c_4KHZ_R1-1446662144-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4c/O4c_4KHZ_R1/STRAIN_HDF/V1/1445986304/V-V1_GWOSC_O4c_4KHZ_R1-1446662144-4096.hdf5"
+    },
+    {
+      "run": "O4b",
+      "frame_start": 1400872960,
+      "t_gps": 1400875332.9219,
+      "template_id": "ECC_60_45_e0.45",
+      "family": "eccentric",
+      "rho_coh_raw": 8.581,
+      "rho_coh_rw": 7.503,
+      "rho_H1": 14.902,
+      "c2_H1": 1.414,
+      "rw_H1": 13.373,
+      "rho_L1": 4.327,
+      "c2_L1": 4.505,
+      "rw_L1": 2.284,
+      "dt_HL_ms": 8.789,
+      "snr_ratio": 0.171,
+      "delta_rw_fwd_minus_rev": 10.577,
+      "dBIC_vs_glitch": -27.38,
+      "dBIC_vs_noise": 7.77,
+      "v1_url": "https://gwosc.org/archive/data/O4b_4KHZ_R1/1399848960/V-V1_GWOSC_O4b_4KHZ_R1-1400872960-4096.hdf5",
+      "v1_osdf_url": "https://osdf-director.osg-htc.org/gwdata/O4b/O4b_4KHZ_R1/STRAIN_HDF/V1/1399848960/V-V1_GWOSC_O4b_4KHZ_R1-1400872960-4096.hdf5"
+    }
+  ]
+}
