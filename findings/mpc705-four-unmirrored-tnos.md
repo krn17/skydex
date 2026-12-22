@@ -97,7 +97,7 @@ known_check:
     - "Live MPC WAMO for all upstream 568/695/705 ITF tracklets"
     - "100% of Dec 14 to 21 Skydex solar-system entries (161/161 bodies checked)"
   result: "0 known-object or prior-claim matches (nearest cataloged distant object >= 0.303 deg = 1,092\" away)."
-reported_to: "Submitted fresh archival ADES PSV batches to MPC on 2026-12-21 (W84: 2026-12-21T07:51:18.359_0000CRLU, 568: 2026-12-21T07:51:21.947_0000CRLV, 645: 2026-12-21T07:51:25.457_0000CRLW), pending MPC archival verification"
+reported_to: "Accepted into MPC archival pipeline on 2026-12-21 (W84: 2026-12-21T07:59:44.438_0000CRLd, 568: 2026-12-21T07:59:47.761_0000CRLe, 645: 2026-12-21T07:59:51.110_0000CRLf), pending MPC archival verification"
 ---
 
 ## Plain-language summary
